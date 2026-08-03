@@ -1,0 +1,5 @@
+com\mycompany\inventariobisuteria\resources\JakartaEE10Resource.class
+com\mycompany\inventariobisuteria\TestConexion.class
+com\mycompany\inventariobisuteria\JakartaRestConfiguration.class
+com\mycompany\inventariobisuteria\ConexionBD.class
+com\mycompany\inventariobisuteria\InventarioServlet.class
